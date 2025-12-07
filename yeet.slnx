@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="yeet.vcxproj" Id="cd09480a-b821-4e41-8f5b-8c554005ddf4" />
+</Solution>
